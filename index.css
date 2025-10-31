@@ -1,0 +1,26 @@
+/*  :NOTE: When working with CSS variables: 
+*   It is recommended to declare them in the ":root" element. That way, they are accesible from everywhere.
+*/
+:root {
+    /* fonts */
+    --font-fam: Arial, Helvetica;
+
+    /* colors */
+    --pri-color: rgba(225, 255, 255, 1);
+    --sec-color: rgba(0, 0, 0, 1);
+    --thi-color: rgb(158, 208, 255);
+    --bg-color: var(--thi-color);
+
+    /* spacing */
+}
+
+* {
+    font-family: var(--font-fam);
+    /* margin: 0; */
+    /* padding: 0; */
+}
+
+body {
+    margin: 1rem;
+    background-color: var(--bg-color);
+}
