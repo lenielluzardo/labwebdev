@@ -1,0 +1,25 @@
+{
+  "name": "labwebdev",
+  "version": "1.0.0",
+  "description": "Hello there, welcome to **Web Development Laboratory**.\r This project is intended to be a personal laboratory to learn and practice web development technologies and trends.",
+  "main": "eleventy.config.js",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lenielluzardo/labwebdev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lenielluzardo/labwebdev/issues"
+  },
+  "homepage": "https://github.com/lenielluzardo/labwebdev#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}
