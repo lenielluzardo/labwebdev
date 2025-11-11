@@ -1,0 +1,15 @@
+---
+layout: base.njk
+title: 🧪 Web Development Laboratory
+---
+
+<p>This project is inteded to learn and practice web development technologies and trends.</p>
+<nav>
+    <ul>
+    {%- for challenge in collections.challenge -%}
+        <p> {{ challenge }} </p>
+    {%- endfor %}
+    </ul>
+    
+    
+</nav>

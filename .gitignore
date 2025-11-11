@@ -1,5 +1,5 @@
 # Eleventy build output
-_site/
+public/
 
 # Node modules
 node_modules/
