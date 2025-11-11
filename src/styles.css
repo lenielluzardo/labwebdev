@@ -2,25 +2,66 @@
 *   It is recommended to declare them in the ":root" element. That way, they are accesible from everywhere.
 */
 :root {
+    /* palette */
+    --federal-blue: rgba(3, 4, 94, 1);
+    --honolulu-blue: rgba(0, 119, 182, 1);
+    --pacific-cyan: rgba(0, 180, 216, 1);
+    --non-photo-blue: rgba(144, 224, 239, 1);
+    --light-cyan: rgba(202, 240, 248, 1);
+
     /* fonts */
     --font-fam: Arial, Helvetica;
+    --font-color: var(--thi-color);
+    
+    --pri-color: var(--light-cyan);
+    --sec-color: var(--honolulu-blue);
+    --thi-color: var(--federal-blue);
 
-    /* colors */
-    --pri-color: rgba(225, 255, 255, 1);
-    --sec-color: rgba(0, 0, 0, 1);
-    --thi-color: rgb(158, 208, 255);
-    --bg-color: var(--thi-color);
+    --web-bg-color: var(--pri-color);
+    --btn-bg-color: var(--sec-color);
 
     /* spacing */
+}
+.light {
+/* themes */
+    --lgh-pri-color: var(--light-cyan);
+    --lgh-pri-color: var(--pacific-cyan);
+    --lgh-thi-color: var(--federal-blue);
+
+    --pri-color: var(--lgh-pri-color);
+    --sec-color: var(--lgh-sec-color);
+    --thi-color: var(--lgh-thi-color);
+
+     /* components */
+    --web-bg-color: var(--thi-color);
+    --btn-bg-color: var(--sec-color);
+
+    --web-bg-color: var(--thi-color);
+    --btn-bg-color: var(--sec-color);
+}
+
+.dark {
+    --drk-pri-color: var(--federal-blue);
+    --drk-sec-color: var(--pacific-cyan);
+    --drk-thi-color: var(--light-cyan);
+
+    --pri-color: var(--drk-pri-color);
+    --sec-color: var(--drk-sec-color);
+    --thi-color: var(--drk-thi-color);
+
+    --font-color: var(--thi-color);
+    --web-bg-color: var(--pri-color);
+    --btn-bg-color: var(--sec-color);
 }
 
 * {
     font-family: var(--font-fam);
+    color: var(--font-color);
     /* margin: 0; */
     /* padding: 0; */
 }
 
 body {
     margin: 1rem;
-    background-color: var(--bg-color);
+    background-color: var(--web-bg-color);
 }
